@@ -1,11 +1,11 @@
 import tkinter as tk
 from tkinter import messagebox
 
-from interfaces.interface_animais import menu_animais
-from interfaces.interface_tutores import menu_tutor
-from interfaces.interface_veterinarios import menu_veterinarios
-from interfaces.interface_consultas import menu_consultas
-from interfaces.interface_prontuarios import menu_prontuario
+from interface_animais import menu_animais
+from interface_tutores import menu_tutor
+from interface_veterinarios import menu_veterinarios
+from interface_consultas import menu_consultas
+from interface_prontuarios import menu_prontuario
 
 
 def abrir_animais():
